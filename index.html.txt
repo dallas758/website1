@@ -1,0 +1,118 @@
+	<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>About Dallas ross</title>
+
+</head>
+
+
+
+<body>
+
+
+
+    <header>
+
+        <h1>Dallas Ross</h1>
+
+        <p>I rodeo.</p>
+
+        <p>I work at a ranch.</p>
+
+    </header>
+
+
+
+    <main>
+
+
+
+        <section>
+
+            <h2>Interests</h2>
+
+            <p>I enjoy rodeo and bull riding.</p>
+
+            <p>I also enjoy going to the gym.</p>
+
+
+
+            <ul>
+
+                <li>Rodeo</li>
+
+                <li>Gym and TikTok</li>
+
+                <li>Football</li>
+
+            </ul>
+
+        </section>
+
+
+
+        <section>
+
+            <h2>School</h2>
+
+            <p>I am student in my sophomore year.</p>
+
+            <p>I am working hard to finish school.</p>
+
+
+
+            <ol>
+
+                <li>English</li>
+
+                <li>Math</li>
+
+                <li>Other classes</li>
+
+            </ol>
+
+        </section>
+
+
+
+        <section>
+
+            <h2>My Goals</h2>
+
+            <p>My short-term goal is to get better at bull riding.</p>
+
+            <p>My long-term goal is to become a successful bull rider.</p>
+
+        </section>
+
+
+
+    </main>
+
+
+
+    <footer>
+
+        <p>Dallas Ross | Class Period: Your Period</p>
+
+    </footer>
+
+
+
+</body>
+
+</html>
+	p { 
+          color: blue;
+          font-size: 16px;
+	}
+
+h1 {
+  background-color: red;
+}
+	    
