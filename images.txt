@@ -1,0 +1,23 @@
+      <head>
+	<meta charset="UTF-8">
+	<title>about | Carson river trails</title>
+	<link rel="stylesheet" href="css/style.css">
+       </head>
+  
+  <img src="carson-river . jpg" alt="carson river">
+
+
+<style>
+.trail-photos{
+  width: 100%;
+  max-width: 700px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow; 0 4px 12px #0004;
+}
+</style>
+
+<img class="trail-photo"
+src="carson-river . jpg"
+alt="beautiful carson river">
